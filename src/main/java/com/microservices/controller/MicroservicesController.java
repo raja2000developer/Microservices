@@ -8,6 +8,6 @@ public class MicroservicesController {
 	
 	@GetMapping("/hello")
 	public String getMessage() {
-		return "Hello World!";
+		return "Hello World! to you";
 	}
 }
